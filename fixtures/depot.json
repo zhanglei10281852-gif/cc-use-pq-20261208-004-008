@@ -1,0 +1,35 @@
+{
+  "depot": "county-depot",
+  "stores": [
+    "east-shop",
+    "west-shop"
+  ],
+  "clockLead": 1000,
+  "products": [
+    {
+      "id": "leaf",
+      "zone": "chilled",
+      "min": 100,
+      "max": 700,
+      "gap": 60000,
+      "excursion": 12000
+    },
+    {
+      "id": "frozen",
+      "zone": "frozen",
+      "min": -2300,
+      "max": -1400,
+      "gap": 60000,
+      "excursion": 0
+    },
+    {
+      "id": "tomato",
+      "zone": "mild",
+      "min": 1000,
+      "max": 1800,
+      "gap": 120000,
+      "excursion": 20000
+    }
+  ]
+}
+
